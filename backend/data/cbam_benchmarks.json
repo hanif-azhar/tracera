@@ -1,0 +1,27 @@
+{
+  "cement": {
+    "benchmark_kgco2e_per_tonne": 766,
+    "product_description": "Grey cement clinker and cement",
+    "cn_codes": ["2523"],
+    "eu_ets_benchmark_year": 2021,
+    "source": "EU CBAM Regulation 2023/956"
+  },
+  "steel": {
+    "benchmark_kgco2e_per_tonne": 1328,
+    "product_description": "Iron and steel products",
+    "cn_codes": ["7206", "7207", "7208"],
+    "source": "EU CBAM Regulation 2023/956"
+  },
+  "aluminium": {
+    "benchmark_kgco2e_per_tonne": 1514,
+    "product_description": "Unwrought aluminium and products",
+    "cn_codes": ["7601"],
+    "source": "EU CBAM Regulation 2023/956"
+  },
+  "fertilizer": {
+    "benchmark_kgco2e_per_tonne": 1559,
+    "product_description": "Nitrogen-based fertilizers",
+    "cn_codes": ["3102", "3105"],
+    "source": "EU CBAM Regulation 2023/956"
+  }
+}

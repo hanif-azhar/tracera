@@ -1,0 +1,19 @@
+{
+  "palm_oil": {
+    "land_use_change": 3.500,
+    "fertilizer_upstream": 0.180,
+    "mill_processing": 0.120,
+    "transport_java": 0.045,
+    "source": "RSPO GHG Calculator 2022 + local adaptation"
+  },
+  "coal_mining_indonesia": {
+    "mining_emissions": 0.045,
+    "unit": "kgCO2e/kg_coal",
+    "source": "Kementerian ESDM 2023"
+  },
+  "pelabuhan_tanjung_priok": {
+    "port_handling": 0.008,
+    "unit": "kgCO2e/tonne",
+    "source": "Pelindo 2023 estimate"
+  }
+}

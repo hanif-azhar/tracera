@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Ordinary Portland Cement",
+    "category": "cement",
+    "functional_unit": "1 tonne",
+    "functional_unit_amount": 1.0,
+    "system_boundary": "cradle_to_gate",
+    "reference_year": 2023,
+    "description": "OPC 43 grade, produced in Java with coal-fired kiln and Java-Bali grid electricity.",
+    "stages": [
+      {"stage_name": "A1_raw_materials", "material_name": "Limestone", "amount": 1350, "unit": "kg", "emission_factor": 0.006, "ef_source": "Ecoinvent 3.9"},
+      {"stage_name": "A1_raw_materials", "material_name": "Clay", "amount": 200, "unit": "kg", "emission_factor": 0.003, "ef_source": "Ecoinvent 3.9"},
+      {"stage_name": "A1_raw_materials", "material_name": "Gypsum", "amount": 40, "unit": "kg", "emission_factor": 0.014, "ef_source": "Ecoinvent 3.9"},
+      {"stage_name": "A3_manufacturing", "material_name": "Kiln fuel (coal)", "amount": 120, "unit": "kg", "emission_factor": 2.424, "ef_source": "IPCC 2006"},
+      {"stage_name": "A3_manufacturing", "material_name": "Electricity (Java-Bali)", "amount": 110, "unit": "kWh", "emission_factor": 0.850, "ef_source": "PLN RUPTL 2023"},
+      {"stage_name": "A2_transport", "material_name": "Raw material transport", "amount": 50, "unit": "tonne_km", "emission_factor": 0.062, "ef_source": "DEFRA 2024"}
+    ]
+  },
+  {
+    "name": "Crude Palm Oil (CPO)",
+    "category": "palm_oil",
+    "functional_unit": "1 tonne CPO",
+    "functional_unit_amount": 1.0,
+    "system_boundary": "cradle_to_gate",
+    "reference_year": 2022,
+    "description": "Crude palm oil from a Sumatran mill, excluding land-use change.",
+    "stages": [
+      {"stage_name": "A1_raw_materials", "material_name": "Fresh Fruit Bunch", "amount": 4500, "unit": "kg", "emission_factor": 0.042, "ef_source": "RSPO GHG Calculator 2022"},
+      {"stage_name": "A3_manufacturing", "material_name": "Mill electricity", "amount": 45, "unit": "kWh", "emission_factor": 0.850, "ef_source": "PLN RUPTL 2023"},
+      {"stage_name": "A3_manufacturing", "material_name": "Mill fuel", "amount": 15, "unit": "kg", "emission_factor": 2.424, "ef_source": "IPCC 2006"},
+      {"stage_name": "A2_transport", "material_name": "FFB transport", "amount": 120, "unit": "tonne_km", "emission_factor": 0.062, "ef_source": "DEFRA 2024"}
+    ]
+  }
+]

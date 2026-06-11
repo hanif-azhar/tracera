@@ -1,0 +1,28 @@
+{
+  "materials": [
+    {"name": "limestone", "factor": 0.006, "unit": "kgCO2e/kg", "source": "Ecoinvent 3.9", "year": 2023},
+    {"name": "clay", "factor": 0.003, "unit": "kgCO2e/kg", "source": "Ecoinvent 3.9", "year": 2023},
+    {"name": "gypsum", "factor": 0.014, "unit": "kgCO2e/kg", "source": "Ecoinvent 3.9", "year": 2023},
+    {"name": "fly_ash", "factor": 0.004, "unit": "kgCO2e/kg", "source": "Ecoinvent 3.9 (economic allocation)", "year": 2023},
+    {"name": "ggbfs_slag", "factor": 0.080, "unit": "kgCO2e/kg", "source": "Ecoinvent 3.9 (granulation+grinding)", "year": 2023},
+    {"name": "clinker", "factor": 0.866, "unit": "kgCO2e/kg", "source": "GNR/WBCSD 2022", "year": 2022},
+    {"name": "steel_crude", "factor": 2.400, "unit": "kgCO2e/kg", "source": "worldsteel LCI 2022", "year": 2022},
+    {"name": "palm_oil_cpo", "factor": 0.420, "unit": "kgCO2e/kg", "source": "RSPO 2022", "year": 2022},
+    {"name": "fresh_fruit_bunch", "factor": 0.042, "unit": "kgCO2e/kg", "source": "RSPO GHG Calculator 2022", "year": 2022},
+    {"name": "cotton_fiber", "factor": 5.900, "unit": "kgCO2e/kg", "source": "Ecoinvent 3.9", "year": 2023},
+    {"name": "plastic_pet", "factor": 3.400, "unit": "kgCO2e/kg", "source": "Ecoinvent 3.9", "year": 2023}
+  ],
+  "energy": [
+    {"name": "coal_combustion", "factor": 2.424, "unit": "kgCO2e/kg", "source": "IPCC 2006", "year": 2006},
+    {"name": "natural_gas", "factor": 2.020, "unit": "kgCO2e/m3", "source": "IPCC 2006", "year": 2006},
+    {"name": "electricity_java_bali", "factor": 0.850, "unit": "kgCO2e/kWh", "source": "PLN RUPTL 2023", "year": 2023},
+    {"name": "electricity_sumatra", "factor": 0.790, "unit": "kgCO2e/kWh", "source": "PLN RUPTL 2023", "year": 2023},
+    {"name": "electricity_kalimantan", "factor": 0.920, "unit": "kgCO2e/kWh", "source": "PLN RUPTL 2023", "year": 2023}
+  ],
+  "transport": [
+    {"name": "truck_heavy", "factor": 0.062, "unit": "kgCO2e/tonne_km", "source": "DEFRA 2024", "year": 2024},
+    {"name": "train_freight", "factor": 0.028, "unit": "kgCO2e/tonne_km", "source": "DEFRA 2024", "year": 2024},
+    {"name": "ship_handysize", "factor": 0.011, "unit": "kgCO2e/tonne_km", "source": "DEFRA 2024", "year": 2024},
+    {"name": "ship_container", "factor": 0.015, "unit": "kgCO2e/tonne_km", "source": "DEFRA 2024", "year": 2024}
+  ]
+}
